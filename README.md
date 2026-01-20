@@ -1,6 +1,6 @@
 # 👋 Hi, I’m **Rodolfo**
 
-🎓 **Information and Communication Technologies Engineer**  
+🎓 **Information and Communication Technologies Engineer - Instituto Tecnológico de Puebla (ITP)**  
 Developer focused on programming, automation, and problem-solving through software.
 
 I’m interested in designing clear, efficient, and well-structured solutions. In this space, I build and document technical projects that reflect my professional growth and practical skills.
